@@ -422,3 +422,26 @@ select {
         gap: 7px;
     }
 }
+
+/* =====================================
+   BHASHABRIDGE — TYPOGRAPHY UPDATE
+   ===================================== */
+
+/* Main interface font */
+body {
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* Product headings and brand */
+h1,
+h2,
+h3,
+.brand {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Small editorial labels */
+.eyebrow {
+    font-family: 'Space Grotesk', sans-serif;
+    letter-spacing: 2px;
+}
