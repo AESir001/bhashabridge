@@ -445,3 +445,191 @@ h3,
     font-family: 'Space Grotesk', sans-serif;
     letter-spacing: 2px;
 }
+
+/* ==========================================
+   BHASHABRIDGE 2.0
+   FEATURE LAUNCHPAD DESIGN
+   Created by Ashik Elahi | AE Lab Notes
+========================================== */
+
+.feature-launchpad {
+    padding: 85px 0;
+    background: linear-gradient(
+        180deg,
+        #FFFFFF 0%,
+        #F2F7FA 100%
+    );
+}
+
+.feature-launchpad .section-heading {
+    text-align: center;
+    margin-bottom: 42px;
+}
+
+.feature-launchpad .section-heading h2 {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.feature-card {
+    --accent: #138A80;
+    --tint: #E5F5F3;
+
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 265px;
+    padding: 27px 23px;
+    border-radius: 20px;
+    border: 1px solid transparent;
+    background: var(--tint);
+    color: #14233F;
+
+    text-decoration: none;
+    overflow: hidden;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.feature-card::after {
+    content: "";
+    position: absolute;
+    width: 140px;
+    height: 140px;
+    right: -48px;
+    top: -48px;
+    border-radius: 50%;
+    background: var(--accent);
+    opacity: 0.07;
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--accent);
+    box-shadow: 0 16px 35px rgba(20, 35, 63, 0.12);
+}
+
+.feature-card:hover::after {
+    transform: scale(1.5);
+}
+
+.feature-card:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
+.feature-icon {
+    display: grid;
+    place-items: center;
+    width: 58px;
+    height: 58px;
+    margin-bottom: 23px;
+    border-radius: 17px;
+    background: rgba(255, 255, 255, 0.8);
+    font-size: 29px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.04);
+}
+
+.feature-card h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 19px;
+    margin-bottom: 9px;
+    color: #14233F;
+}
+
+.feature-card p {
+    color: #526176;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.feature-action {
+    margin-top: auto;
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 700;
+    transition: letter-spacing 0.2s ease;
+}
+
+.feature-card:hover .feature-action {
+    letter-spacing: 0.4px;
+}
+
+/* Individual feature colors */
+
+.feature-translate {
+    --accent: #138A80;
+    --tint: #E5F5F3;
+}
+
+.feature-dictionary {
+    --accent: #7655CC;
+    --tint: #F0EBFF;
+}
+
+.feature-phrasebook {
+    --accent: #D97732;
+    --tint: #FFF0E4;
+}
+
+.feature-learning {
+    --accent: #3568C8;
+    --tint: #EAF1FF;
+}
+
+/* Tablet layout */
+
+@media (max-width: 950px) {
+    .feature-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile layout */
+
+@media (max-width: 520px) {
+
+    .feature-launchpad {
+        padding: 60px 0;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .feature-card {
+        min-height: 220px;
+        padding: 23px;
+    }
+
+    .feature-launchpad .section-heading {
+        text-align: left;
+    }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .feature-card,
+    .feature-card::after,
+    .feature-action {
+        transition: none;
+    }
+
+    .feature-card:hover {
+        transform: none;
+    }
+}
