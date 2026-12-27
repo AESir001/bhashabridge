@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="BhashaBridge Translation Lab - multilingual communication across Bangla, English and Hindi.">
+
+    <title>Translation Lab | BhashaBridge</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,600;1,700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a href="index.html" class="brand">
+                <span class="brand-mark">BB</span>
+                <span>
+                    BhashaBridge
+                    <small>by Ashik Elahi</small>
+                </span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="index.html#phrase-library">Phrasebook</a>
+                <a href="index.html#about">About</a>
+            </nav>
+
+            <span class="brand-credit">AE LAB NOTES</span>
+
+        </div>
+    </header>
+
+
+    <!-- TRANSLATION HERO -->
+
+    <main>
+
+        <section class="hero">
+
+            <div class="container">
+
+                <p class="eyebrow">
+                    🌍 MULTILINGUAL COMMUNICATION
+                </p>
+
+                <h1>
+                    Translation
+                    <span>Lab</span>
+                </h1>
+
+                <p class="hero-description">
+                    Explore words, meanings and expressions
+                    across Bangla, English and Hindi.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- TRANSLATION WORKSPACE -->
+
+        <section class="library-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">YOUR LANGUAGE WORKSPACE</p>
+
+                    <h2>Find the right words.</h2>
+
+                    <p>
+                        Enter a word, sentence or paragraph
+                        to explore multilingual translation.
+                    </p>
+
+                </div>
+
+
+                <div class="translator-shell">
+
+                    <!-- SOURCE LANGUAGE -->
+
+                    <div class="translator-panel">
+
+                        <div class="translator-toolbar">
+
+                            <label for="sourceLanguage">
+                                Translate from
+                            </label>
+
+                            <select id="sourceLanguage">
+
+                                <option value="auto">
+                                    Auto-detect
+                                </option>
+
+                                <option value="bn">
+                                    🇧🇩 Bangla
+                                </option>
+
+                                <option value="en">
+                                    🇬🇧 English
+                                </option>
+
+                                <option value="hi">
+                                    🇮🇳 Hindi
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <textarea
+                            id="sourceText"
+                            maxlength="3000"
+                            placeholder="Type or paste your word or sentence here..."
+                            aria-label="Text to translate"
+                        ></textarea>
+
+
+                        <div class="translator-bottom">
+
+                            <span id="characterCount">
+                                0 / 3000
+                            </span>
+
+                            <button
+                                type="button"
+                                id="clearButton">
+                                Clear text
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SWAP BUTTON -->
+
+                    <div class="translator-swap">
+
+                        <button
+                            type="button"
+                            id="swapButton"
+                            aria-label="Swap languages"
+                            title="Swap languages">
+                            ⇄
+                        </button>
+
+                    </div>
+
+
+                    <!-- TARGET LANGUAGE -->
+
+                    <div class="translator-panel">
+
+                        <div class="translator-toolbar">
+
+                            <label for="targetLanguage">
+                                Translate into
+                            </label>
+
+                            <select id="targetLanguage">
+
+                                <option value="en">
+                                    🇬🇧 English
+                                </option>
+
+                                <option value="bn">
+                                    🇧🇩 Bangla
+                                </option>
+
+                                <option value="hi">
+                                    🇮🇳 Hindi
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="translation-output"
+                             id="translationOutput"
+                             aria-live="polite">
+
+                            <div class="output-placeholder">
+
+                                <span>✨</span>
+
+                                <p>
+                                    Your translation will
+                                    appear here.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="translator-bottom">
+
+                            <span>
+                                Translation result
+                            </span>
+
+                            <button
+                                type="button"
+                                id="copyButton"
+                                disabled>
+                                Copy result
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- TRANSLITERATION OPTIONS -->
+
+                <div class="transliteration-panel">
+
+                    <h3>🔤 Pronunciation & Transliteration</h3>
+
+                    <p>
+                        View Bangla and Hindi words using
+                        the English alphabet.
+                    </p>
+
+                    <div id="transliterationOutput"
+                         class="transliteration-output">
+
+                        Transliteration results will appear here.
+
+                    </div>
+
+                </div>
+
+
+                <!-- FEATURE INFORMATION -->
+
+                <div class="translation-info">
+
+                    <div>
+                        <span>🌐</span>
+                        <h3>Three Languages</h3>
+                        <p>Bangla, English and Hindi.</p>
+                    </div>
+
+                    <div>
+                        <span>📖</span>
+                        <h3>Meaning & Context</h3>
+                        <p>Understand more than individual words.</p>
+                    </div>
+
+                    <div>
+                        <span>🔤</span>
+                        <h3>Romanized Text</h3>
+                        <p>Explore pronunciation using Latin letters.</p>
+                    </div>
+
+                </div>
+
+                <p class="translation-notice">
+                    Translation service is under development.
+                    Results will be connected to a translation
+                    engine in a later release.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <p>
+                Independent project by
+                <strong>Ashik Elahi</strong>.
+            </p>
+
+            <p>
+                AE Lab Notes · BhashaBridge
+            </p>
+
+            <p>
+                © 2026 Ashik Elahi. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
